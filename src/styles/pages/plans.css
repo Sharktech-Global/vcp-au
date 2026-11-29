@@ -257,8 +257,8 @@ html:not(.js) .billing button[aria-pressed='true'] {
 
 .plan__pitch p {
 	margin-top: 6px;
-	font-size: 14px;
-	line-height: 1.6;
+	font-size: 16px;
+	line-height: 1.5;
 	color: var(--muted);
 }
 
@@ -1079,4 +1079,23 @@ html:not(.js) .billing button[aria-pressed='true'] {
 		grid-template-columns: minmax(0, 1fr);
 		padding: 24px;
 	}
+}
+
+.plans__next {
+	max-width: 68ch;
+	margin-top: 36px;
+	font-size: 16px;
+	line-height: 1.5;
+	color: var(--ink);
+}
+
+.plans__next a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 4px;
+	font-weight: 600;
+	color: inherit;
+	text-decoration: underline;
+	text-underline-offset: 3px;
 }

@@ -93,7 +93,7 @@ The AI does not give tax, accounting or compliance advice. When a prospect asks 
 
 Plans start at $50 + GST a month for the Starter front desk package. The AI voice agent and follow-up campaigns are on Elevate, from $300 + GST a month billed annually, or $360 + GST month to month. Custom integrations with the tools you already use are $500 + GST one-off. Every plan is on the [plans page](/plans).
 
-See what is set up for your firm on the [VCPility for accountants](/industries/accountants) page, or read about the [AI receptionist for accountants](/industries/ai-receptionist-for-accountants).
+See what is set up for your firm on the [VCPility for accountants](/industries/accountants) page, or read about the [AI receptionist for accountants](/industries/ai-receptionist-for-accountants). Winning the enquiry in the first place is covered in [how to get more accounting clients](/blog/how-to-get-more-accounting-clients).
 
 ## Frequently asked questions
 

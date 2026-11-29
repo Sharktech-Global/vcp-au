@@ -314,3 +314,46 @@
 		animation: none;
 	}
 }
+
+.contact-facts__title {
+	max-width: 16em;
+	margin-bottom: 16px;
+	font-size: clamp(28px, 2vw + 16px, 44px);
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: -0.03em;
+}
+
+.contact-facts p {
+	max-width: 68ch;
+	margin-top: 16px;
+	font-size: 16px;
+	line-height: 1.5;
+	color: var(--ink);
+}
+
+.contact-facts a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.contact-facts__links {
+	display: grid;
+	gap: 8px;
+	margin-top: 16px;
+	padding: 0;
+	list-style: none;
+}
+
+.contact-facts__links a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 8px 0;
+	font-size: 16px;
+	line-height: 1.5;
+}

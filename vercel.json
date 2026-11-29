@@ -1,3 +1,19 @@
 {
-	"trailingSlash": false
+	"trailingSlash": false,
+	"redirects": [
+		{ "source": "/home", "destination": "/", "permanent": true },
+		{ "source": "/home-page", "destination": "/", "permanent": true },
+		{ "source": "/index.html", "destination": "/", "permanent": true },
+		{ "source": "/pricing", "destination": "/plans", "permanent": true },
+		{ "source": "/about", "destination": "/about-us", "permanent": true },
+		{ "source": "/services", "destination": "/web-services", "permanent": true },
+		{ "source": "/contact-us", "destination": "/contact", "permanent": true },
+		{ "source": "/demo", "destination": "/contact", "permanent": true },
+		{ "source": "/book-a-demo", "destination": "/contact", "permanent": true },
+		{ "source": "/industries", "destination": "/#built-for-you", "permanent": true },
+		{ "source": "/accounting", "destination": "/industries/accountants", "permanent": true },
+		{ "source": "/accountants", "destination": "/industries/accountants", "permanent": true },
+		{ "source": "/industries/accounting", "destination": "/industries/accountants", "permanent": true },
+		{ "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "permanent": true }
+	]
 }

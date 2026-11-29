@@ -2245,6 +2245,10 @@ html:not(.js) .chart__line path {
 		padding: clamp(20px, 4vw, 40px);
 	}
 
+	.index__title {
+		white-space: normal;
+	}
+
 	.pain__grid {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
@@ -2421,5 +2425,40 @@ html:not(.js) .chart__line path {
 	.pa-apps__tile,
 	.pa-call__icon {
 		animation: none;
+	}
+}
+
+.industries__links {
+	max-width: 68ch;
+	margin-top: 28px;
+	font-size: 16px;
+	line-height: 1.5;
+	color: var(--ink);
+}
+
+.industries__links a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 4px;
+	font-weight: 600;
+	color: var(--ink);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+/* The row hover wash extends into the gutter. On a 280px screen that extension
+   widens the page, so keep the wash inside the row. */
+@media (max-width: 400px) {
+	.index__row::before {
+		inset: 0;
+	}
+}
+
+/* The floating photo is 300px wide. Hide it when the window cannot hold it,
+   including a narrow desktop window, so the page does not scroll sideways. */
+@media (max-width: 900px) {
+	.index__preview {
+		display: none;
 	}
 }

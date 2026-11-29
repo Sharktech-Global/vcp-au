@@ -66,8 +66,8 @@
 
 .footer__desc {
 	margin-bottom: 28px;
-	font-size: 15px;
-	line-height: 1.65;
+	font-size: 16px;
+	line-height: 1.5;
 	color: var(--f-text);
 }
 
@@ -80,8 +80,8 @@
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	width: 42px;
-	height: 42px;
+	width: 44px;
+	height: 44px;
 	color: var(--f-text);
 	border: 1px solid var(--f-rule);
 	border-radius: 50%;
@@ -125,8 +125,12 @@
 
 /* A hairline draws in under the link on hover */
 .footer__link {
-	display: inline-block;
-	font-size: 15px;
+	display: inline-flex;
+	align-items: center;
+	min-width: 44px;
+	min-height: 44px;
+	font-size: 16px;
+	line-height: 1.5;
 	color: var(--f-text);
 	background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat;
 	transition:
@@ -191,6 +195,15 @@
 .footer__contact-value {
 	color: var(--f-text);
 	transition: color 0.2s ease;
+}
+
+a.footer__contact-value {
+	display: inline-flex;
+	align-items: center;
+	min-width: 44px;
+	min-height: 44px;
+	font-size: 16px;
+	line-height: 1.5;
 }
 
 a.footer__contact-value:hover {

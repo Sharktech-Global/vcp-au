@@ -29,6 +29,11 @@ VCPility also provides website design and development, web applications, e-comme
 - [Blog](https://www.vcpility.com.au/blog): practical guides on speed to lead, Google reviews, website enquiries and choosing a CRM in Australia
 - [Moving from a spreadsheet to a CRM](https://www.vcpility.com.au/blog/spreadsheet-to-crm): signs a spreadsheet has stopped working, what to move across, cleaning contacts, pipeline stages, staff use and keeping customer data secure
 
+## Guides for accounting firms
+
+- [Best CRM for accountants in Australia](https://www.vcpility.com.au/blog/best-crm-for-accountants-australia): comparison of practice software, general CRMs and VCPility, with published pricing
+- [CRM for accountants](https://www.vcpility.com.au/industries/accountants): accounting CRM for Australian firms, including calls, meetings and follow-up
+
 ## Contact
 
 - Email: growth@vcpility.com.au
