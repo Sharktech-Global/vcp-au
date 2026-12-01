@@ -63,7 +63,7 @@ Measure outcomes, not conversations. Track enquiries answered, time to first rep
 
 ## Where VCPility fits
 
-VCPility is the web services division of Sharktech Global, built and supported by [Sharktech Global](/built-by-sharktech). Its [managed agentic AI deployment](/web-services/agentic-ai-deployment) designs, connects, tests and manages AI agents for professional services firms and start-ups, with clear limits and a person to hand over to. Founders can start with the [start-ups page](/industries/startups), or [book a strategy call](/contact).
+VCPility is the web services division of Sharktech Global, built and supported by [Sharktech Global](/built-by-sharktech). Its [managed agentic AI deployment](/web-services/agentic-ai-deployment) designs, connects, tests and manages AI agents for professional services firms and start-ups, with clear limits and a person to hand over to. The wider offer is explained in [what a managed growth service is](/blog/what-is-a-managed-growth-service). Founders can read [CRM for start-ups in Australia](/blog/crm-for-startups-australia), or [book a strategy call](/contact).
 
 ## Frequently asked questions
 
@@ -73,7 +73,7 @@ An agent that answers website chat and books discovery calls. It is simple to se
 
 ### Can an AI agent answer my phone?
 
-Yes. The VCPility AI voice agent answers calls, takes details and books meetings, and is included from the Elevate plan.
+Yes. The VCPility AI voice agent answers calls, takes details and books meetings, and is included from the Elevate plan. Advice practices can read the guide to an [AI receptionist for financial advisers](/blog/ai-receptionist-for-financial-advisers).
 
 ### Will AI replace my staff?
 

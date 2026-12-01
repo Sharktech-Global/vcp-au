@@ -31,7 +31,22 @@ export interface Industry {
 	steps: { title: string; desc: string }[];
 	/** VCPility tools used on this page's setup */
 	tools: string[];
-	faqs: { q: string; a: string }[];
+	faqs: { q: string; a: string; link?: { href: string; label: string } }[];
+	/** When set, this is the H1 and headline stays the display line */
+	h1?: string;
+	comparison?: {
+		title: string;
+		paragraphs: CopyBlock[];
+		columns: string[];
+		rows: string[][];
+	};
+	serviceArea?: { title: string; paragraphs: CopyBlock[] };
+	/** Extra body sentences, rendered only when present */
+	related?: CopyBlock[];
+}
+
+export interface CopyBlock {
+	parts: ({ text: string } | { href: string; label: string })[];
 }
 
 const steps = [
@@ -51,9 +66,10 @@ export const industries: Industry[] = [
 		summary: 'Win more new clients in tax time and all year. Every call and enquiry answered, booked and followed up.',
 		headline: ['More new clients.', 'Less chasing.'],
 		lead: 'VCPility answers every enquiry your accounting firm gets, books the first meeting and follows up until the client signs. Your team stays on billable work.',
-		seoTitle: 'CRM and AI Automation for Accountants | VCPility',
+		h1: 'CRM for Accountants in Australia',
+		seoTitle: 'CRM for Accountants and Accounting Firms in Australia | VCPility',
 		seoDescription:
-			'Australian-led CRM and AI automation for accounting firms. Answer every enquiry, book first meetings automatically and follow up new clients.',
+			'Accounting CRM for Australian firms: every call and enquiry answered, meetings booked and proposals followed up. Built by Sharktech Global in Liverpool NSW.',
 		keywords:
 			'CRM for accountants Australia, accounting firm CRM, client onboarding automation accounting firm, lead management for accountants, AI receptionist for accountants',
 		facts: [
@@ -101,7 +117,78 @@ export const industries: Industry[] = [
 				q: 'How much does it cost?',
 				a: 'Plans are published in Australian dollars on the plans page, billed monthly or annually, plus GST. The AI voice agent is included from the Elevate plan.',
 			},
+			{
+				q: 'What is the best CRM for accounting firms?',
+				a: 'It depends on the job. Practice software runs client work. A client acquisition CRM wins new clients. Named options and published prices are in the comparison.',
+				link: {
+					href: '/blog/best-crm-for-accountants-australia',
+					label: 'Read the comparison',
+				},
+			},
 		],
+		comparison: {
+			title: 'Accounting CRM vs practice management software',
+			paragraphs: [
+				{
+					parts: [
+						{
+							text: 'Practice software runs jobs, deadlines and billing. An accounting CRM wins the client before that work starts. Read the ',
+						},
+						{
+							href: '/blog/best-crm-for-accountants-australia',
+							label: 'best CRM for accountants compared',
+						},
+						{
+							text: ', then see how an ',
+						},
+						{
+							href: '/industries/ai-receptionist-for-accountants',
+							label: 'AI receptionist for accountants',
+						},
+						{ text: ' covers calls your team cannot take during tax time.' },
+					],
+				},
+			],
+			columns: ['', 'CRM for winning clients', 'Practice management software'],
+			rows: [
+				['Main job', 'Enquiries, meetings, proposals and reviews', 'Jobs, deadlines, workpapers and billing'],
+				['When it matters', 'Before the client signs', 'After the client is engaged'],
+				[
+					'Used together',
+					'Sits beside practice software and connects where an API is available',
+					'Stays in place. It is not replaced',
+				],
+			],
+		},
+		serviceArea: {
+			title: 'Serving accounting firms across NSW',
+			paragraphs: [
+				{
+					parts: [
+						{
+							text: 'The office is at Level 1, 244 Macquarie St, Liverpool NSW 2170. Client meetings in South Yarra are by appointment. Set-up and support are delivered remotely, including for firms in Newcastle, Wollongong, the Central Coast, Parramatta and Penrith.',
+						},
+					],
+				},
+				{
+					parts: [
+						{
+							text: 'VCPility is built by Sharktech Global. The CRM records which enquiries become clients. Firms that also want reporting across the wider business can look at Sharktech Global ',
+						},
+						{
+							href: 'https://www.sharktech.com.au/services/business-intelligence',
+							label: 'business intelligence',
+						},
+						{ text: '. For the steps that turn those enquiries into clients, read ' },
+						{
+							href: '/blog/how-to-get-more-accounting-clients',
+							label: 'how to get more accounting clients',
+						},
+						{ text: '.' },
+					],
+				},
+			],
+		},
 	},
 	{
 		slug: 'bookkeepers',
@@ -209,6 +296,18 @@ export const industries: Industry[] = [
 			{
 				q: 'Does the AI give financial advice?',
 				a: 'No. The AI agent answers general questions about your practice, qualifies the enquiry and books a meeting. Advice always comes from your advisers.',
+			},
+		],
+		related: [
+			{
+				parts: [
+					{ text: 'If missed calls are the gap, read what to check in an ' },
+					{
+						href: '/blog/ai-receptionist-for-financial-advisers',
+						label: 'AI receptionist for financial advisers',
+					},
+					{ text: '. It answers calls and books meetings. It does not give advice.' },
+				],
 			},
 		],
 	},
@@ -321,6 +420,17 @@ export const industries: Industry[] = [
 				a: 'Yes. Start on a smaller plan and move up as the team and pipeline grow. Custom plans cover larger builds and integrations.',
 			},
 		],
+		related: [
+			{
+				parts: [
+					{ text: 'The buyer guide is ' },
+					{ href: '/blog/crm-for-startups-australia', label: 'CRM for start-ups in Australia' },
+					{
+						text: '. It covers what to set up before the first hire, and the traps in a free CRM or a large global CRM.',
+					},
+				],
+			},
+		],
 	},
 	{
 		slug: 'ai-receptionist-for-accountants',
@@ -374,6 +484,19 @@ export const industries: Industry[] = [
 			{
 				q: 'How much does it cost?',
 				a: 'The AI voice agent is included on the Elevate and Dominate plans with free minutes. Extra minutes are charged only while the AI is on a call, at the rate shown on the plans page.',
+			},
+		],
+		related: [
+			{
+				parts: [
+					{ text: 'The receptionist is part of the ' },
+					{ href: '/industries/accountants', label: 'CRM for accountants' },
+					{
+						text: ' setup. It answers calls and books meetings. It does not replace practice software. For a side by side look at practice software, general CRMs and a client acquisition CRM, read the ',
+					},
+					{ href: '/blog/best-crm-for-accountants-australia', label: 'best CRM for accountants' },
+					{ text: ' guide.' },
+				],
 			},
 		],
 	},

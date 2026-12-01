@@ -16,7 +16,7 @@ interface Props {
 }
 
 const { industry } = Astro.props;
-const { name, title, headline, lead, facts, overview, image, problems, included, steps, tools, faqs, seoTitle, seoDescription, keywords } = industry;
+const { name, title, headline, lead, facts, overview, image, problems, included, steps, tools, faqs, seoTitle, seoDescription, keywords, h1, comparison, serviceArea, related } = industry;
 const others = industries
 	.map((s, i) => ({ ...s, num: i + 1 }))
 	.filter((s) => s.slug !== industry.slug);
@@ -49,10 +49,13 @@ const schema = [
 	{
 		'@context': 'https://schema.org',
 		'@type': 'FAQPage',
-		mainEntity: faqs.map(({ q, a }) => ({
+		mainEntity: faqs.map(({ q, a, link }) => ({
 			'@type': 'Question',
 			name: q,
-			acceptedAnswer: { '@type': 'Answer', text: a },
+			acceptedAnswer: {
+				'@type': 'Answer',
+				text: link ? `${a} ${link.label} (${new URL(link.href, site).href})` : a,
+			},
 		})),
 	},
 	{
@@ -91,16 +94,36 @@ const schema = [
 				Industries · {name}
 			</p>
 
+			{
+				h1 && (
+					<h1 class="svc-hero__query reveal" style="--d: 0.06s">
+						{h1}
+					</h1>
+				)
+			}
+
 			<div class="page-hero__grid">
-				<h1 class="page-hero__title reveal-lines" style="--d: 0.08s">
-					{
-						headline.map((text, i) => (
-							<span class="line" style={`--i: ${i}`}>
-								<span class:list={['line__inner', i === headline.length - 1 && 'muted']}>{text}</span>
-							</span>
-						))
-					}
-				</h1>
+				{h1 ? (
+					<p class="page-hero__title reveal-lines" style="--d: 0.08s">
+						{
+							headline.map((text, i) => (
+								<span class="line" style={`--i: ${i}`}>
+									<span class:list={['line__inner', i === headline.length - 1 && 'muted']}>{text}</span>
+								</span>
+							))
+						}
+					</p>
+				) : (
+					<h1 class="page-hero__title reveal-lines" style="--d: 0.08s">
+						{
+							headline.map((text, i) => (
+								<span class="line" style={`--i: ${i}`}>
+									<span class:list={['line__inner', i === headline.length - 1 && 'muted']}>{text}</span>
+								</span>
+							))
+						}
+					</h1>
+				)}
 
 				<div>
 					<p class="lead reveal" style="--d: 0.2s">{lead}</p>
@@ -281,6 +304,88 @@ const schema = [
 		</div>
 	</section>
 
+	{
+		comparison && (
+			<section class="chapter svc-extra">
+				<div class="container">
+					<p class="label reveal">
+						<span class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>
+						Compare
+					</p>
+					<h2 class="svc-extra__title">{comparison.title}</h2>
+					{
+						comparison.paragraphs.map((block) => (
+							<p class="svc-extra__copy">
+								{block.parts.map((part) => ('href' in part ? <a href={part.href}>{part.label}</a> : part.text))}
+							</p>
+						))
+					}
+					<div class="svc-table-wrap">
+						<table class="svc-table">
+							<thead>
+								<tr>
+									{comparison.columns.map((column) => (
+										<th scope="col">{column}</th>
+									))}
+								</tr>
+							</thead>
+							<tbody>
+								{comparison.rows.map((row) => (
+									<tr>
+										{row.map((cell, i) => (i === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>))}
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</section>
+		)
+	}
+
+	{
+		serviceArea && (
+			<section class="chapter svc-extra">
+				<div class="container">
+					<p class="label reveal">
+						<span class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>
+						New South Wales
+					</p>
+					<h2 class="svc-extra__title">{serviceArea.title}</h2>
+					{
+						serviceArea.paragraphs.map((block) => (
+							<p class="svc-extra__copy">
+								{block.parts.map((part) =>
+									'href' in part ? (
+										<a href={part.href}>{part.label}</a>
+									) : (
+										part.text
+									),
+								)}
+							</p>
+						))
+					}
+				</div>
+			</section>
+		)
+	}
+
+	{
+		related && related.length > 0 && (
+			<section class="chapter svc-extra">
+				<div class="container">
+					{
+						related.map((block) => (
+							<p class="svc-extra__copy">
+								{block.parts.map((part) => ('href' in part ? <a href={part.href}>{part.label}</a> : part.text))}
+							</p>
+						))
+					}
+				</div>
+			</section>
+		)
+	}
+
 	<!-- ============================================
 	     05 FAQ: sticky heading beside the accordion
 	     ============================================ -->
@@ -295,13 +400,21 @@ const schema = [
 			</div>
 			<div class="svc-faq__list reveal" style="--d: 0.15s">
 				{
-					faqs.map(({ q, a }, i) => (
+					faqs.map(({ q, a, link }, i) => (
 						<details open={i === 0}>
 							<summary>
 								{q}
 								<span class="svc-faq__icon" aria-hidden="true" />
 							</summary>
-							<p>{a}</p>
+							<p>
+								{a}
+								{link && (
+									<>
+										{' '}
+										<a href={link.href}>{link.label}</a>
+									</>
+								)}
+							</p>
 						</details>
 					))
 				}

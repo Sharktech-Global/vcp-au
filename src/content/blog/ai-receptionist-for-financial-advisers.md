@@ -4,8 +4,8 @@ description: 'An AI receptionist can answer every call to an advice practice and
 category: Financial Planners
 date: 2026-11-09
 author: 'VCPility Team, Sharktech Global'
-seoTitle: 'AI Receptionist for Australian Financial Advisers | VCPility'
-seoDescription: 'What an AI receptionist should do for an Australian advice practice, the privacy rules to check, how options compare and what it costs with VCPility.'
+seoTitle: 'AI Receptionist for Financial Advisers in Australia | VCPility'
+seoDescription: 'An AI receptionist for financial advisers in Australia answers every call, books meetings and reviews, and does not give advice. See what to check first.'
 cover: ../../assets/home/industries/real-estate.jpg
 coverAlt: 'A smiling professional in a grey blazer holding a tablet on an apartment balcony'
 ---

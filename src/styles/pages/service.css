@@ -33,9 +33,16 @@
 	align-items: center;
 	gap: 8px;
 	margin-bottom: 20px;
-	font-size: 13px;
+	font-size: 16px;
 	font-weight: 500;
+	line-height: 1.5;
 	color: var(--muted);
+}
+
+.svc-crumbs a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
 }
 
 .svc-crumbs a {
@@ -781,4 +788,77 @@
 		animation: none;
 		opacity: 0;
 	}
+}
+
+/* Optional industry sections. Rendered only when the entry sets them. */
+
+.svc-hero__query {
+	margin: 0 0 18px;
+	max-width: 22em;
+	font-size: clamp(20px, 1vw + 16px, 28px);
+	font-weight: 600;
+	line-height: 1.5;
+	letter-spacing: -0.02em;
+	color: var(--ink);
+	scroll-margin-top: 110px;
+}
+
+.svc-extra__title {
+	max-width: 18em;
+	margin: 12px 0 16px;
+	font-size: clamp(28px, 2vw + 16px, 44px);
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: -0.03em;
+	color: var(--ink);
+	overflow-wrap: anywhere;
+}
+
+.svc-extra__copy {
+	max-width: 68ch;
+	margin-top: 16px;
+	font-size: 16px;
+	line-height: 1.5;
+	color: var(--ink);
+}
+
+.svc-extra__copy a,
+.svc-faq__list a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 2px;
+	font-weight: 600;
+	color: var(--ink);
+	text-decoration: underline;
+	text-decoration-thickness: 1.5px;
+	text-underline-offset: 3px;
+}
+
+.svc-table-wrap {
+	width: 100%;
+	max-width: 100%;
+	margin-top: 28px;
+	overflow-x: auto;
+}
+
+.svc-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.svc-table th,
+.svc-table td {
+	padding: 14px 16px 14px 0;
+	text-align: left;
+	vertical-align: top;
+	border-bottom: 1px solid var(--rule);
+	overflow-wrap: break-word;
+}
+
+.svc-table th {
+	font-weight: 600;
+	color: var(--ink);
 }

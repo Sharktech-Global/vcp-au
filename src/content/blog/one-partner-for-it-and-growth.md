@@ -66,7 +66,7 @@ Privacy matters too. The Office of the Australian Information Commissioner recom
 
 ## Where VCPility fits
 
-VCPility is the web services division of Sharktech Global, built and supported by [Sharktech Global](/built-by-sharktech). VCPility runs the growth system for professional services firms through its [managed growth service](/web-services/managed-growth), and connects firms to Sharktech for [managed IT](/web-services/managed-it-partner) and [cybersecurity](/web-services/cybersecurity-partner). If you are an accountant, start with the [accountants page](/industries/accountants). To talk it through, [book a strategy call](/contact).
+VCPility is the web services division of Sharktech Global, built and supported by [Sharktech Global](/built-by-sharktech). VCPility runs the growth system for professional services firms through its [managed growth service](/web-services/managed-growth). The guide to [what a managed growth service is](/blog/what-is-a-managed-growth-service) compares that with an agency and an in-house hire. The same company builds the [AI CRM and business automation](/) platform, and connects firms to Sharktech for [managed IT](/web-services/managed-it-partner) and [cybersecurity](/web-services/cybersecurity-partner). If you are an accountant, start with the [accountants page](/industries/accountants). To talk it through, [book a strategy call](/contact).
 
 ## Frequently asked questions
 

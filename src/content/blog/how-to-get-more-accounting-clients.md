@@ -5,7 +5,7 @@ category: Accountants
 date: 2026-11-15
 author: 'VCPility Team, Sharktech Global'
 seoTitle: 'How to Get More Accounting Clients in Australia | VCPility'
-seoDescription: 'How Australian accounting firms win more clients: reply in minutes, follow up every proposal, run a referral routine and earn genuine Google reviews.'
+seoDescription: 'How to get more accounting clients in Australia: reply in minutes, follow up every proposal, ask for referrals and earn genuine Google reviews.'
 cover: ../../assets/contact/careers.jpg
 coverAlt: 'A small team working on laptops around a shared wooden table in a bright office'
 ---

@@ -77,6 +77,8 @@ Most founders choose between doing it themselves with separate tools, hiring fre
 | Hiring an in-house marketer | Businesses with steady revenue | Salary cost before you have the pipeline to justify it |
 | A managed growth system | Founders who want it built and run for them | Choose one with published pricing and an Australian team you can call |
 
+A managed growth system is not the same as hiring an agency for one project. The difference is set out in [what a managed growth service is](/blog/what-is-a-managed-growth-service).
+
 ## How much does it cost to market a new business with VCPility?
 
 VCPility plans start at $50 + GST a month for the Starter front desk package. Launch, built for new firms and start-ups, is $70 + GST a month billed annually, or $85 + GST month to month, with a 30-day free trial. Plans that include a website, SEO and social media management start with Elevate.

@@ -71,6 +71,6 @@ Run a simple test this week. Count the calls that went to voicemail. Then ask ho
 
 ## Next step
 
-Read what is included on the [AI receptionist for accountants](/industries/ai-receptionist-for-accountants) page, or see the full [VCPility for accountants](/industries/accountants) setup.
+Read what is included on the [AI receptionist for accountants](/industries/ai-receptionist-for-accountants) page, or see the full [VCPility for accountants](/industries/accountants) setup. Advice practices can use the same checks in the guide to an [AI receptionist for financial advisers](/blog/ai-receptionist-for-financial-advisers).
 
 [Book a demo](/contact) and hear the AI receptionist answer a call for your firm.

@@ -1,8 +1,8 @@
 ---
 title: 'What Is a Managed Growth Service, and Is It Better Than an Agency?'
 description: 'A managed growth service runs the whole path from first enquiry to signed client, not just the ads. Here is how it compares with a marketing agency and an in-house hire for Australian professional services firms.'
-seoTitle: 'What Is a Managed Growth Service? Agency Compared | VCPility'
-seoDescription: 'What a managed growth service is, how it compares with a marketing agency or an in-house hire, and which suits Australian professional services firms.'
+seoTitle: 'Managed Growth and Managed Marketing Services | VCPility'
+seoDescription: 'A managed growth service runs the path from enquiry to signed client. See how it differs from managed marketing services, an agency and an in-house hire.'
 category: Professional Services
 date: 2026-11-13
 author: 'VCPility Team, Sharktech Global'
@@ -62,9 +62,13 @@ Judge it by booked meetings and new clients, not activity. A good provider repor
 
 ## Where VCPility fits
 
-VCPility is the web services division of Sharktech Global, built and supported by [Sharktech Global](/built-by-sharktech). Its [managed growth service](/web-services/managed-growth) sets up and runs your CRM, AI agents, website, search, reviews and follow-up, with [managed agentic AI](/web-services/agentic-ai-deployment) and, through Sharktech, [managed IT](/web-services/managed-it-partner) when you need them. See the [accountants page](/industries/accountants) for a profession-specific view, or [book a strategy call](/contact).
+VCPility is the web services division of Sharktech Global, built and supported by [Sharktech Global](/built-by-sharktech). The [AI CRM and business automation](/) platform is the system underneath. Its [managed growth service](/web-services/managed-growth) sets up and runs your CRM, AI agents, website, search, reviews and follow-up, with [managed agentic AI](/web-services/agentic-ai-deployment) and, through Sharktech, [managed IT](/web-services/managed-it-partner) when you need them. See the [accountants page](/industries/accountants) for a profession-specific view, or [book a strategy call](/contact).
 
 ## Frequently asked questions
+
+### Is a managed growth service the same as managed marketing services?
+
+Not always. Managed marketing services often mean a team running campaigns. A managed growth service, as this page uses the term, also runs the reply, the booking and the follow-up through to a signed client. If the provider only runs ads and social posts, and then hands the enquiry to you, that is an agency.
 
 ### Is a managed growth service the same as a fractional marketing team?
 
