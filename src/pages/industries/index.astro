@@ -1,0 +1,246 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { industries } from '../../data/industries';
+import '../../styles/pages/service.css';
+
+/* /industries: the index of every industry page. It lists each entry in
+   src/data/industries.ts, so a new industry appears here automatically.
+   Same template parts and classes as the industry pages; no new styles. */
+
+const pad = (n: number) => String(n).padStart(2, '0');
+const arrow = '<path d="M5 12h14M12 5l7 7-7 7"/>';
+
+// The logo's five colour bars, used as small accents (index 0-4 maps to --brand-1 … --brand-5)
+const brand = (i: number) => `var(--brand-${(i % 5) + 1})`;
+
+const facts = [
+	{ label: 'Industries', value: `${industries.length} with their own page` },
+	{ label: 'Office', value: 'Liverpool NSW' },
+	{ label: 'Victoria', value: 'South Yarra meetings by appointment' },
+];
+
+const faqs = [
+	{
+		q: 'Which industries does VCPility work with?',
+		a: 'VCPility has pages for accountants, bookkeepers, financial planners, mortgage brokers and start-ups, plus an AI receptionist set-up for accounting firms. Each page explains where that industry loses new clients and what VCPility sets up to fix it.',
+	},
+	{
+		q: 'Does VCPility replace my practice or industry software?',
+		a: 'No. VCPility handles winning new clients: enquiries, follow-up, bookings and reviews. The software you use for client work keeps running that work.',
+	},
+	{
+		q: 'How quickly can a business go live?',
+		a: 'Most businesses are capturing and answering enquiries within days. Full builds with a new website are scheduled at onboarding.',
+	},
+	{
+		q: 'Where is VCPility based?',
+		a: 'VCPility works from the Sharktech Global office in Liverpool NSW and meets Victorian clients in South Yarra by appointment. Set-up and support are done remotely for businesses across Australia.',
+	},
+	{
+		q: 'How much does it cost?',
+		a: 'Plans are published in Australian dollars on the plans page, billed monthly or annually, plus GST.',
+	},
+];
+
+// Structured data: the list of industry pages, the questions and answers, and the breadcrumb trail
+const site = Astro.site?.href ?? 'https://www.vcpility.com.au/';
+const pageUrl = new URL('/industries', site).href;
+const schema = [
+	{
+		'@context': 'https://schema.org',
+		'@type': 'CollectionPage',
+		name: 'CRM and AI automation by industry',
+		url: pageUrl,
+		author: { '@type': 'Organization', name: 'VCPility Team, Sharktech Global' },
+		publisher: { '@id': `${site}#organization` },
+		mainEntity: {
+			'@type': 'ItemList',
+			itemListElement: industries.map((industry, i) => ({
+				'@type': 'ListItem',
+				position: i + 1,
+				name: industry.title,
+				url: new URL(`/industries/${industry.slug}`, site).href,
+			})),
+		},
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'FAQPage',
+		mainEntity: faqs.map(({ q, a }) => ({
+			'@type': 'Question',
+			name: q,
+			acceptedAnswer: { '@type': 'Answer', text: a },
+		})),
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: [
+			{ '@type': 'ListItem', position: 1, name: 'Home', item: site },
+			{ '@type': 'ListItem', position: 2, name: 'Industries', item: pageUrl },
+		],
+	},
+];
+---
+
+<Layout
+	title="CRM and AI Automation by Industry in Australia | VCPility"
+	description="Industry pages for accountants, bookkeepers, financial planners, mortgage brokers and start-ups, showing how VCPility answers and follows up every enquiry."
+	keywords="CRM by industry Australia, CRM for accountants, CRM for bookkeepers, CRM for financial planners, mortgage broker CRM, CRM for start-ups, AI receptionist for accountants"
+	schema={schema}
+>
+	<!-- ============================================
+	     Hero: breadcrumb, two-tone headline, answer first, facts strip
+	     ============================================ -->
+	<section class="page-hero svc-hero" data-pause-offscreen>
+		<canvas class="svc-hero__grid" aria-hidden="true" data-flicker-grid></canvas>
+
+		<div class="container">
+			<nav class="svc-crumbs reveal" aria-label="Breadcrumb">
+				<a href="/">Home</a>
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+				<span aria-current="page">Industries</span>
+			</nav>
+
+			<p class="label reveal" style="--d: 0.04s">
+				<span class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>
+				Industries · VCPility Team, Sharktech Global
+			</p>
+
+			<div class="page-hero__grid">
+				<h1 class="page-hero__title reveal-lines" style="--d: 0.08s">
+					<span class="line" style="--i: 0"><span class="line__inner">CRM and AI automation</span></span>
+					<span class="line" style="--i: 1"><span class="line__inner muted">by industry.</span></span>
+				</h1>
+
+				<div>
+					<p class="lead reveal" style="--d: 0.2s">
+						VCPility sets up a CRM pipeline, AI agents, online booking and follow-up for Australian professional
+						services firms. Each industry below has its own page that explains where that type of business loses
+						new clients and what VCPility sets up to answer, book and follow up every enquiry.
+					</p>
+					<div class="page-hero__buttons reveal" style="--d: 0.28s">
+						<a href="/contact" class="btn btn--accent btn--shine" data-magnetic>
+							Book a demo
+							<svg viewBox="0 0 24 24" aria-hidden="true" set:html={arrow} />
+						</a>
+						<a href="/plans" class="btn btn--link">See pricing</a>
+					</div>
+				</div>
+			</div>
+
+			<dl class="svc-facts">
+				{
+					facts.map(({ label, value }, i) => (
+						<div class="reveal" style={`--d: ${0.3 + i * 0.06}s; --c: ${brand(i * 2)}`}>
+							<dt>{label}</dt>
+							<dd>{value}</dd>
+						</div>
+					))
+				}
+			</dl>
+		</div>
+	</section>
+
+	<!-- ============================================
+	     01 Every industry page: the same index the industry pages use
+	     ============================================ -->
+	<section class="chapter svc-more" id="all-industries">
+		<div class="container">
+			<p class="label reveal"><span class="label__num">01</span>All industries</p>
+
+			<div class="chapter__head">
+				<h2 class="display reveal-lines" style="--d: 0.1s">
+					<span class="line"><span class="line__inner">Which industries</span></span>
+					<span class="line" style="--i: 1"><span class="line__inner muted">does VCPility serve?</span></span>
+				</h2>
+				<p class="lead reveal" style="--d: 0.2s">
+					VCPility is built by Sharktech Global, which also takes on larger operational automation projects.
+					<a href="https://www.sharktech.com.au/services/business-automation" class="btn btn--link">
+						Sharktech Global business automation
+						<svg viewBox="0 0 24 24" aria-hidden="true" set:html={arrow} />
+					</a>
+				</p>
+			</div>
+
+			<ul class="svc-more__list">
+				{
+					industries.map(({ slug, name, summary }, i) => (
+						<li class="reveal" style={`--d: ${i * 0.05}s`}>
+							<a href={`/industries/${slug}`} class="svc-more__item" aria-label={`${name}: ${summary}`}>
+								<span class="svc-more__num">{pad(i + 1)}</span>
+								<span class="svc-more__title" data-scramble>
+									{name}
+								</span>
+								<span class="svc-more__desc">{summary}</span>
+								<svg class="svc-more__arrow" viewBox="0 0 24 24" aria-hidden="true" set:html={arrow} />
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<!-- ============================================
+	     02 FAQ: sticky heading beside the accordion
+	     ============================================ -->
+	<section class="chapter svc-faq">
+		<div class="container svc-faq__grid">
+			<div class="svc-faq__head">
+				<p class="label reveal"><span class="label__num">02</span>FAQ</p>
+				<h2 class="display reveal-lines" style="--d: 0.1s">
+					<span class="line"><span class="line__inner">What do firms</span></span>
+					<span class="line" style="--i: 1"><span class="line__inner muted">ask first?</span></span>
+				</h2>
+			</div>
+			<div class="svc-faq__list reveal" style="--d: 0.15s">
+				{
+					faqs.map(({ q, a }, i) => (
+						<details open={i === 0}>
+							<summary>
+								{q}
+								<span class="svc-faq__icon" aria-hidden="true" />
+							</summary>
+							<p>{a}</p>
+						</details>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<!-- ============================================
+	     Closing CTA: shader panel with Ripple rings (Magic UI)
+	     ============================================ -->
+	<section class="finale">
+		<div class="container">
+			<div class="finale__panel" data-pause-offscreen>
+				<canvas class="shader" aria-hidden="true" data-shader></canvas>
+				<span class="ripple" aria-hidden="true">
+					{[0, 1, 2, 3, 4].map((n) => <span style={`--n: ${n}`} />)}
+				</span>
+
+				<div class="finale__inner">
+					<span class="bars bars--light reveal" aria-hidden="true"
+						><span></span><span></span><span></span><span></span><span></span></span
+					>
+					<h2 class="finale__title reveal-lines" style="--d: 0.1s">
+						<span class="line"><span class="line__inner">Not sure which</span></span>
+						<span class="line" style="--i: 1"><span class="line__inner">page fits your firm?</span></span>
+					</h2>
+					<p class="finale__text reveal" style="--d: 0.25s">
+						Book a 30-minute demo. We will show you where enquiries are being lost and how VCPility catches them.
+					</p>
+					<div class="finale__buttons reveal" style="--d: 0.3s">
+						<a href="/contact" class="btn btn--light btn--shine" data-magnetic>
+							Book a demo
+							<svg viewBox="0 0 24 24" aria-hidden="true" set:html={arrow} />
+						</a>
+						<a href="mailto:growth@vcpility.com.au" class="btn btn--link btn--on-ink">growth@vcpility.com.au</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+</Layout>
