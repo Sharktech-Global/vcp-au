@@ -10,7 +10,6 @@
 		{ "source": "/contact-us", "destination": "/contact", "permanent": true },
 		{ "source": "/demo", "destination": "/contact", "permanent": true },
 		{ "source": "/book-a-demo", "destination": "/contact", "permanent": true },
-		{ "source": "/industries", "destination": "/#built-for-you", "permanent": true },
 		{ "source": "/accounting", "destination": "/industries/accountants", "permanent": true },
 		{ "source": "/accountants", "destination": "/industries/accountants", "permanent": true },
 		{ "source": "/industries/accounting", "destination": "/industries/accountants", "permanent": true },
