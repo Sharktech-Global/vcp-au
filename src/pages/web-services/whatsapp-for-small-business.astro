@@ -1,0 +1,335 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../../layouts/Layout.astro';
+import timelineCard from '../../assets/web-services/whatsapp-campaign-timeline.webp';
+import '../../styles/pages/service.css';
+import '../../styles/pages/post.css';
+import '../../styles/pages/whatsapp-small-business.css';
+
+/* Illustrative CRM timeline drawn for this page (SVG source, delivered as webp).
+   No third-party photograph and no external licence.
+   It shows an email confirmation, an SMS reminder, an opted-in campaign message
+   and a review request on one sample contact. */
+
+const seoTitle = 'WhatsApp for Small Business in Australia | VCPility';
+const seoDescription =
+	'WhatsApp for small business in Australia: opted-in campaigns, review requests and booking notes, stored in the same CRM record as email and SMS.';
+
+const arrow = '<path d="M5 12h14M12 5l7 7-7 7"/>';
+
+const heroFacts = [
+	{ label: 'For', value: 'Owners whose customers already message on WhatsApp' },
+	{ label: 'Includes', value: 'Campaigns and review requests' },
+	{ label: 'Alongside', value: 'Email and SMS in the CRM' },
+];
+
+const keyFacts = [
+	'WhatsApp Campaigns are listed on the features page.',
+	'Review requests can reach customers by SMS, email or WhatsApp.',
+	'Later WhatsApp messages need the person\'s number or username, and opt-in.',
+	'A telephone number linked to a customer is personal information.',
+];
+
+const faqs = [
+	{
+		q: 'Is WhatsApp useful for a small Australian business?',
+		a: 'Yes, when the customer already messages that way and has opted in. It suits a reminder they agreed to, a review request, and a campaign to that same list. SMS and email still carry the booking for people who do not use WhatsApp.',
+	},
+	{
+		q: 'Does VCPility include WhatsApp campaigns and review requests?',
+		a: 'Yes. WhatsApp Campaigns are listed with the other tools. Review requests can reach customers by SMS, email or WhatsApp. Booking confirmations go by email and SMS, and the contact stays in the CRM.',
+	},
+	{
+		q: 'Can I message a customer who already has my personal number?',
+		a: 'Not from that fact alone. WhatsApp asks for their number or username and for opt-in before later messages. If the message promotes your service, the Spam Act also requires consent, a clear sender and a working unsubscribe.',
+	},
+	{
+		q: 'Where do I see what is included?',
+		a: 'Prices are not on this page. The plans page lists what is included. The features page lists WhatsApp campaigns, review requests, booking and the CRM.',
+	},
+];
+
+const site = Astro.site?.href ?? 'https://www.vcpility.com.au/';
+const pageUrl = new URL(Astro.url.pathname, site).href;
+const sharktechOrg = 'https://www.sharktech.com.au/#organization';
+
+const schema = [
+	{
+		'@context': 'https://schema.org',
+		'@type': 'Service',
+		'@id': `${pageUrl}#service`,
+		name: 'WhatsApp for small business',
+		serviceType: 'WhatsApp for small business',
+		description: seoDescription,
+		url: pageUrl,
+		areaServed: { '@type': 'Country', name: 'Australia' },
+		provider: {
+			'@id': `${site}#organization`,
+			parentOrganization: { '@id': sharktechOrg },
+		},
+		creator: { '@id': sharktechOrg },
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'FAQPage',
+		mainEntity: faqs.map(({ q, a }) => ({
+			'@type': 'Question',
+			name: q,
+			acceptedAnswer: { '@type': 'Answer', text: a },
+		})),
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: [
+			{ '@type': 'ListItem', position: 1, name: 'Home', item: site },
+			{ '@type': 'ListItem', position: 2, name: 'Web Services', item: new URL('/web-services', site).href },
+			{ '@type': 'ListItem', position: 3, name: 'WhatsApp for small business', item: pageUrl },
+		],
+	},
+];
+---
+
+<Layout
+	title={seoTitle}
+	description={seoDescription}
+	keywords="whatsapp for small business, whatsapp marketing for small business, whatsapp business australia, whatsapp campaigns, review requests"
+	image={timelineCard}
+	schema={schema}
+>
+	<section class="page-hero svc-hero" data-pause-offscreen>
+		<canvas class="svc-hero__grid" aria-hidden="true" data-flicker-grid></canvas>
+		<div class="container">
+			<nav class="svc-crumbs reveal" aria-label="Breadcrumb">
+				<a href="/">Home</a>
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+				<a href="/web-services">Web services</a>
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+				<span aria-current="page">WhatsApp for small business</span>
+			</nav>
+
+			<p class="label reveal" style="--d: 0.04s">
+				<span class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>
+				Campaigns and review requests
+			</p>
+
+			<div class="page-hero__grid">
+				<h1 class="page-hero__title reveal-lines" style="--d: 0.08s">
+					<span class="line"><span class="line__inner">WhatsApp for small business</span></span>
+					<span class="line" style="--i: 1"><span class="line__inner muted">for Australian service owners</span></span>
+				</h1>
+				<div>
+					<p class="lead reveal" style="--d: 0.2s">
+						A customer who messages family overseas on WhatsApp will often message the business there too. With a
+						clear yes, it can carry a reminder, a review request or a short campaign. Without that yes, it is spam.
+					</p>
+					<div class="page-hero__buttons reveal" style="--d: 0.28s">
+						<a href="/contact" class="btn btn--accent btn--shine" data-magnetic>
+							Book a demo
+							<svg viewBox="0 0 24 24" aria-hidden="true" set:html={arrow} />
+						</a>
+						<a href="/features" class="btn btn--link">See the tools</a>
+					</div>
+				</div>
+			</div>
+
+			<dl class="svc-facts">
+				{
+					heroFacts.map(({ label, value }, i) => (
+						<div class="reveal" style={`--d: ${0.3 + i * 0.06}s; --c: var(--brand-${i + 1})`}>
+							<dt>{label}</dt>
+							<dd>{value}</dd>
+						</div>
+					))
+				}
+			</dl>
+		</div>
+	</section>
+
+	<section class="chapter">
+		<div class="container wa-body">
+			<div class="wa-intro">
+				<p class="label reveal"><span class="label__num">01</span>Key facts</p>
+				<ul class="wa-facts">
+					{keyFacts.map((fact) => <li>{fact}</li>)}
+				</ul>
+			</div>
+
+			<article class="prose">
+				<h2>What is WhatsApp good for in a small business?</h2>
+				<p>
+					WhatsApp is useful for a short message the customer has already agreed to receive. That includes a booking
+					confirmation or reminder where they opted in, a review request after the visit, a campaign to that same
+					opted-in list, and a saved reply for questions you answer every week. SMS and email still do the rest.
+				</p>
+				<p>
+					Owners in Sydney, Newcastle and Wollongong see the same split. Some clients already talk on WhatsApp,
+					especially when they message family overseas. Others never will, so the booking confirmation still goes by
+					email and SMS.
+				</p>
+
+				<figure>
+					<Image
+						src={timelineCard}
+						alt="Illustrative CRM contact timeline for Jordan Lee, with an email confirmation sent, an SMS reminder scheduled, an opted-in campaign message and a review request ready to send."
+						width={1200}
+						height={630}
+						widths={[640, 960, 1200]}
+						sizes="(max-width: 800px) 92vw, 760px"
+						loading="lazy"
+					/>
+					<figcaption>Illustrative contact timeline. The name is a sample.</figcaption>
+				</figure>
+
+				<h2>What is WhatsApp not good for?</h2>
+				<p>
+					It is a poor channel for anyone who has not agreed to hear from you, and for mixing business chats with a
+					personal phone. A quote, a contract or a long file still belongs in email. A customer who does not use
+					WhatsApp will not see the message at all.
+				</p>
+				<p>
+					WhatsApp marketing for a small business is a note to people who opted in.
+				</p>
+
+				<h2>How does the WhatsApp Business app differ from the Platform?</h2>
+				<p>
+					Meta sets out two products. The WhatsApp Business app is for small businesses who personally manage
+					conversations with customers. The WhatsApp Business Platform is for medium and large businesses that message
+					customers at scale, with software sending the messages rather than a person typing each one.
+				</p>
+				<p>
+					WhatsApp Business in Australia is that same split.
+					<a href="https://business.whatsapp.com/">Meta's business page</a>
+					calls the Platform side programmatic access. Quick replies in the app are
+					<a href="https://faq.whatsapp.com/1791149784551042/">shortcuts for messages you frequently send</a>.
+				</p>
+
+				<h2>What does WhatsApp's opt-in rule require?</h2>
+				<p>
+					WhatsApp's Business Messaging Policy asks for two things before a later message. The person has given you
+					their mobile number or username, and they have opted in to later messages or calls from you. You must honour
+					a request to stop, including one made away from WhatsApp, and you must not spam them.
+				</p>
+				<p>
+					Record who agreed, when and how, on the CRM contact. A number from a personal chat is not that permission.
+					The rule is on
+					<a href="https://business.whatsapp.com/policy">WhatsApp's Business Messaging Policy</a>.
+				</p>
+
+				<h2>Does the Spam Act 2003 cover WhatsApp messages?</h2>
+				<p>
+					Yes. The ACMA describes spam as an unwanted electronic marketing message, including by email, text or instant
+					message. A WhatsApp message that offers, advertises or promotes a service is commercial, so you need consent,
+					you must identify your business, and you must include a working unsubscribe. A plain reminder with no
+					advertisement is generally not spam.
+				</p>
+				<p>
+					Express consent can be a form, a ticked box, a call or a face-to-face yes. You cannot message someone to ask
+					for it. Name the business, keep the details correct for 30 days, and action an unsubscribe within 5 working
+					days at no fee. See
+					<a href="https://www.acma.gov.au/dealing-with-spam">Dealing with spam</a>
+					and
+					<a href="https://www.acma.gov.au/avoid-sending-spam">Avoid sending spam</a>.
+				</p>
+
+				<h2>How do you protect a customer's phone number?</h2>
+				<p>
+					A telephone number kept with a customer's name is personal information. The OAIC lists a telephone number as
+					a common example. Store it on the business CRM record, not in a personal WhatsApp chat beside family
+					messages, and limit who on the team can export the list.
+				</p>
+				<p>
+					Where the Privacy Act covers the business, protect that number from unauthorised access and loss. See
+					<a href="https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/handling-personal-information/what-is-personal-information">what the OAIC counts as personal information</a>.
+					A message that asks for a code or a login is a reason to stop and check.
+					<a href="https://www.sharktech.com.au/services/cybersecurity">Sharktech Global's cybersecurity service</a>
+					covers account protection for businesses in NSW and regional NSW.
+				</p>
+
+				<h2>Why keep WhatsApp in the same CRM record as email and SMS?</h2>
+				<p>
+					Keep the WhatsApp campaign on the same contact as email and SMS, or you will message someone twice, or
+					message them after they opted out of one channel. VCPility holds the contact, WhatsApp campaigns, email and
+					SMS in one CRM. Review requests can go by SMS, email or WhatsApp. Booking confirmations go by email and SMS.
+				</p>
+				<p>
+					Use
+					<a href="/web-services/appointment-reminder-software">appointment reminder software</a>
+					for the email and SMS nudge,
+					<a href="/web-services/crm-setup">CRM set-up</a>
+					for the contact, and
+					<a href="/web-services/reputation-management">reputation management</a>
+					for the review request.
+					<a href="/blog/speed-to-lead">Speed to lead</a>
+					is the fast reply to a new enquiry. Repeated follow-up that staff still type by hand is the work in
+					<a href="https://www.sharktech.com.au/services/business-automation">Sharktech Global's business automation service</a>,
+					for NSW and regional NSW. VCPility, the small business and professional services edition of Launch Your
+					Dream, is built by Sharktech Global.
+				</p>
+
+				<h2>What should a small business send on WhatsApp first?</h2>
+				<p>
+					Start with one job, and with customers who have already said yes. Leave the booking confirmation on email and
+					SMS, because not every customer uses WhatsApp. Then follow the steps below, and stop when someone opts out.
+					A wider campaign can wait.
+				</p>
+				<ol>
+					<li>Record who opted in, and when.</li>
+					<li>Send the booking by email and SMS.</li>
+					<li>Send one review request on the agreed channel.</li>
+					<li>Send a short campaign to that opted-in list.</li>
+				</ol>
+			</article>
+
+			<div class="wa-faq svc-faq__list">
+				{
+					faqs.map(({ q, a }, i) => (
+						<details open={i === 0}>
+							<summary>
+								{q}
+								<span class="svc-faq__icon" aria-hidden="true" />
+							</summary>
+							<p>{a}</p>
+						</details>
+					))
+				}
+			</div>
+
+			<p class="wa-credit">
+				VCPility is the web services division of Sharktech Global.
+				<a href="https://www.sharktech.com.au/">Built by Sharktech Global</a>.
+			</p>
+		</div>
+	</section>
+
+	<section class="finale">
+		<div class="container">
+			<div class="finale__panel" data-pause-offscreen>
+				<canvas class="shader" aria-hidden="true" data-shader></canvas>
+				<span class="ripple" aria-hidden="true">
+					{[0, 1, 2, 3, 4].map((n) => <span style={`--n: ${n}`} />)}
+				</span>
+				<div class="finale__inner">
+					<span class="bars bars--light reveal" aria-hidden="true">
+						<span></span><span></span><span></span><span></span><span></span>
+					</span>
+					<h2 class="finale__title reveal-lines" style="--d: 0.1s">
+						<span class="line"><span class="line__inner">A clear yes,</span></span>
+						<span class="line" style="--i: 1"><span class="line__inner">then the first send</span></span>
+					</h2>
+					<p class="finale__text reveal" style="--d: 0.25s">
+						Record the opt-in, keep the booking on email and SMS, then send one review request. Book a demo from the
+						<a href="/contact">contact page</a>. The <a href="/plans">plans page</a> shows what is included.
+					</p>
+					<div class="finale__buttons reveal" style="--d: 0.3s">
+						<a href="/contact" class="btn btn--light btn--shine" data-magnetic>
+							Book a demo
+							<svg viewBox="0 0 24 24" aria-hidden="true" set:html={arrow} />
+						</a>
+						<a href="/plans" class="btn btn--link btn--on-ink">See plans</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+</Layout>

@@ -1,0 +1,8 @@
+Original UI mockup drawn for the WhatsApp for small business page.
+
+Source: src/assets/web-services/whatsapp-campaign-timeline.svg
+Delivered: src/assets/web-services/whatsapp-campaign-timeline.webp
+
+No third-party photograph. No external licence. No WhatsApp or Meta logo, and no trademarked interface copy.
+
+The card shows a sample CRM contact timeline: an email confirmation, an SMS reminder, an opted-in campaign message and a review request. The name is illustrative.

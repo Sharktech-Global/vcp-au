@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Contact timeline with a campaign message and a review request</title>
+  <desc id="desc">Illustrative CRM timeline for a sample contact, with an email confirmation, an SMS reminder, an opted-in campaign message and a review request.</desc>
+  <rect width="1200" height="630" fill="#f6f7f9"/>
+  <g transform="translate(56 36)">
+    <rect width="1088" height="558" rx="28" fill="#ffffff" stroke="#0d1f381a"/>
+    <g transform="translate(48 36)">
+      <rect width="8" height="28" rx="2" fill="#5b8fd0"/>
+      <rect x="14" width="8" height="28" rx="2" fill="#77be4a"/>
+      <rect x="28" width="8" height="28" rx="2" fill="#7f4c80"/>
+      <rect x="42" width="8" height="28" rx="2" fill="#f4c443"/>
+      <rect x="56" width="8" height="28" rx="2" fill="#e8452f"/>
+      <text x="84" y="20" fill="#667085" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600">Contact timeline</text>
+    </g>
+    <text x="48" y="124" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="40" font-weight="650">Jordan Lee</text>
+    <text x="48" y="160" fill="#667085" font-family="Inter, system-ui, sans-serif" font-size="18">Sample contact. Opted in to messages.</text>
+    <g transform="translate(48 196)">
+      <rect width="992" height="72" rx="16" fill="#f6f7f9"/>
+      <circle cx="36" cy="36" r="8" fill="#77be4a"/>
+      <text x="60" y="30" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="650">Email confirmation</text>
+      <text x="60" y="54" fill="#667085" font-family="Inter, system-ui, sans-serif" font-size="16">Sent when the booking is made</text>
+      <text x="900" y="42" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="650">Sent</text>
+    </g>
+    <g transform="translate(48 280)">
+      <rect width="992" height="72" rx="16" fill="#f6f7f9"/>
+      <circle cx="36" cy="36" r="8" fill="#5b8fd0"/>
+      <text x="60" y="30" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="650">SMS reminder</text>
+      <text x="60" y="54" fill="#667085" font-family="Inter, system-ui, sans-serif" font-size="16">Scheduled before the visit</text>
+      <text x="860" y="42" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="650">Scheduled</text>
+    </g>
+    <g transform="translate(48 364)">
+      <rect width="992" height="72" rx="16" fill="#eef3f8"/>
+      <circle cx="36" cy="36" r="8" fill="#7f4c80"/>
+      <text x="60" y="30" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="650">Campaign message</text>
+      <text x="60" y="54" fill="#667085" font-family="Inter, system-ui, sans-serif" font-size="16">Hi Jordan. Your visit is tomorrow at 2:00 pm. Reply if you need another time.</text>
+      <text x="868" y="42" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="650">Opted in</text>
+    </g>
+    <g transform="translate(48 448)">
+      <rect width="992" height="72" rx="16" fill="#f6f7f9"/>
+      <circle cx="36" cy="36" r="8" fill="#f4c443"/>
+      <text x="60" y="30" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="650">Review request</text>
+      <text x="60" y="54" fill="#667085" font-family="Inter, system-ui, sans-serif" font-size="16">Thanks for coming in. A short review helps other local customers.</text>
+      <text x="890" y="42" fill="#0d1f38" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="650">Ready</text>
+    </g>
+  </g>
+</svg>

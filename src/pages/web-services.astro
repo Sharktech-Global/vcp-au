@@ -43,6 +43,19 @@ const servicesSchema = {
 				areaServed: { '@type': 'Country', name: 'Australia' },
 			},
 		},
+		{
+			'@type': 'ListItem',
+			position: services.length + 2,
+			item: {
+				'@type': 'Service',
+				name: 'WhatsApp for small business',
+				description:
+					'Opted-in WhatsApp campaigns and review requests for Australian service businesses, kept on the same CRM record as email and SMS.',
+				url: new URL('/web-services/whatsapp-for-small-business', site).href,
+				provider: { '@id': `${site}#organization` },
+				areaServed: { '@type': 'Country', name: 'Australia' },
+			},
+		},
 	],
 };
 const arrow = '<path d="M5 12h14M12 5l7 7-7 7"/>';
@@ -294,6 +307,24 @@ const steps = [
 							<li>Email and SMS</li>
 							<li>Rescheduling</li>
 							<li>CRM</li>
+						</ul>
+					</div>
+					<svg class="ws-index__arrow" viewBox="0 0 24 24" aria-hidden="true" set:html={arrow} />
+				</li>
+				<li class="ws-index__row reveal">
+					<span class="ws-index__num">{pad(services.length + 2)}</span>
+					<h3 class="ws-index__title">
+						<a href="/web-services/whatsapp-for-small-business">WhatsApp for small business</a>
+					</h3>
+					<div class="ws-index__body">
+						<p>
+							Opted-in WhatsApp campaigns and review requests for service businesses, kept on the same CRM record as
+							email and SMS.
+						</p>
+						<ul class="ws-tags">
+							<li>Campaigns</li>
+							<li>Review requests</li>
+							<li>Opt-in</li>
 						</ul>
 					</div>
 					<svg class="ws-index__arrow" viewBox="0 0 24 24" aria-hidden="true" set:html={arrow} />
