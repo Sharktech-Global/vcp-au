@@ -82,3 +82,5 @@ None of this is complicated. The hard part is doing it every single time, for ev
 - You see your rating and review count trending over time.
 
 VCPility's review management does exactly this. It sends the right request at the right moment and brings every review into one dashboard, with AI-suggested replies you can approve in a click. [Explore review management](/features#review-management) or [book a demo](/contact).
+
+A review request can also go by WhatsApp when the client has opted in. [WhatsApp for small business](/web-services/whatsapp-for-small-business) sets out when that fits, and when email or SMS is the better ask.
