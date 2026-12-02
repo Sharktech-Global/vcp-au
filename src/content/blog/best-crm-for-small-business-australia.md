@@ -36,17 +36,17 @@ Prices below were read on each vendor's own pricing page on 2 December 2026. Ven
 
 | Option | Best suited to | Starting price on the vendor page | Free plan | Set-up |
 |---|---|---|---|---|
-| HubSpot | Teams that want a general CRM for contacts, deals and pipelines | Starter from A$11 a seat a month, a new customer offer | Yes, up to 2 users and 1,000 contacts | Self set-up |
-| Zoho CRM | Teams that want a configurable CRM | See vendor website (no figure in the page text) | Yes, 3 users | Self set-up |
-| Pipedrive | Sales teams that work a deal pipeline | US$14 a seat a month, billed annually | No. 14-day free trial | Self set-up |
+| HubSpot | Teams that want a general CRM for contacts, deals and pipelines | Starter from A$11 a seat a month as a limited new customer offer, against a list price of A$31 | Yes, up to 2 users and 1,000 contacts | Self set-up |
+| Zoho CRM | Teams that want a configurable CRM | Standard A$22 a user a month, billed annually, including local taxes | Yes, 3 users | Self set-up |
+| Pipedrive | Sales teams that work a deal pipeline | Lite AU$19 a seat a month, billed annually | No. 14-day free trial | Self set-up |
 | Salesforce Starter Suite | Teams that may grow into a larger Salesforce system | AU$35 a user a month, billed monthly or annually | Not stated | Self set-up |
-| VCPility | Owners who want enquiries answered, booked and followed up for them | A$50 a month plus GST on Starter, same price monthly or annually | No | Starter is live in 60 minutes. Launch includes chat widget and calendar set-up |
+| VCPility | Owners who want enquiries answered, booked and followed up for them | A$50 a month plus GST on Starter, same price monthly or annually | No | Launch includes chat widget and calendar set-up |
 
-**HubSpot.** The CRM pricing page, shown in AUD, lists a free plan for up to two users and 1,000 contacts with no time limit. Starter is shown from A$11 a seat a month as a new customer discount, and the page also shows A$31 a seat a month without saying which billing term each figure applies to. Prices are subject to applicable tax.
+**HubSpot.** The CRM pricing page lists a free plan for up to two users and 1,000 contacts with no time limit. Starter has a list price of A$31 a seat a month, and new customers can get a limited-time offer from A$11 a seat a month. The offer is for new customers only, and prices are subject to applicable tax.
 
-**Zoho CRM.** The pricing page states a free edition for three users and paid Standard, Professional and Enterprise editions per user a month, but no figures appeared in the page text on 2 December 2026. Local taxes such as GST are charged on top.
+**Zoho CRM.** The pricing page lists a free edition for up to three users, and paid editions per user a month, billed annually: Standard A$22, Professional A$35.20, Enterprise A$60.50 and Ultimate A$80.30. The page states that these prices include local taxes.
 
-**Pipedrive.** Plans are priced in US dollars per seat a month, billed annually: Lite US$14, Growth US$39, Premium US$59 and Ultimate US$79. Each plan has a 14-day free trial.
+**Pipedrive.** The pricing page, viewed from Australia, lists plans in Australian dollars per seat a month, billed annually: Lite AU$19, Growth AU$49, Premium AU$79 and Ultimate AU$109. Each plan has a 14-day free trial.
 
 **Salesforce.** The Australian small business pricing page lists Starter Suite at AU$35 a user a month, billed monthly or annually, and Pro Suite at AU$140 a user a month, billed annually with a contract. Both are starting prices and the page notes that transaction fees apply.
 
@@ -86,7 +86,7 @@ If you have the time and skills, a self set-up CRM can work well. If you do not,
 
 ## Where can I get CRM help in Sydney, Geelong, Ballarat or Bendigo?
 
-VCPility is built and supported by [Sharktech Global](/built-by-sharktech) from its office in Liverpool, NSW. Most set-up for businesses across Sydney and regional NSW is done remotely, so you do not need to travel or wait for a site visit.
+VCPility is supported from an office in Liverpool, NSW. Most set-up for businesses across Sydney and regional NSW is done remotely, so you do not need to travel or wait for a site visit.
 
 For businesses in Geelong, Ballarat and Bendigo, set-up is also remote, and client meetings are available in South Yarra by appointment.
 
