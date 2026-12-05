@@ -120,3 +120,5 @@ A small firm needs a CRM when enquiries are being missed, proposals are not foll
 ### How much does a CRM for an accounting firm cost?
 
 It depends on the product, the number of users and whether set-up and automation are included. Check each vendor's current published pricing. VCPility publishes its plans in Australian dollars on the [plans page](/plans).
+
+[Book a demo](/contact) and we will show you where your firm is losing enquiries today.
